@@ -1,0 +1,19 @@
+$primary: #275a46;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", sans-serif;
+@use "bootstrap/scss/bootstrap" with ($primary: $primary, $font-family-sans-serif: $font-family-sans-serif);
+body { background: #faf9f6; color: #252b27; }
+a { color: #275a46; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.brand { font-size: 1.5rem; font-weight: 750; color: #252b27; letter-spacing: -.05em; }
+.brand-dot { color: #c56c43; }
+.shop-intro h1 { max-width: 700px; font-size: clamp(2.2rem, 5vw, 4.1rem); letter-spacing: -.045em; white-space: pre-line; }
+.product-image, .product-placeholder { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px; }
+.product-placeholder { display: grid; place-items: center; background: #e7ebe3; color: #61705b; font-size: .95rem; }
+.product-link { color: inherit; display: block; }
+.product-link:hover { text-decoration: none; }
+.product-link:hover h2 { text-decoration: underline; }
+.summary { background: #efeee8; padding: 1.5rem; border-radius: 8px; }
+.auth-panel { max-width: 550px; }
+.quantity { width: 90px; }
+.preserve-lines { white-space: pre-line; }
+.admin-nav { padding-bottom: 1rem; border-bottom: 1px solid #dcded8; }
