@@ -1,0 +1,1 @@
+<p>Halo {{ $order->customer_name }},</p><p>Pesanan {{ $order->invoice }} sudah dikirim. Nomor resi {{ $order->tracking_number }}.</p><a href="{{ route('customer.view_order', $order->invoice) }}">Lihat pesanan</a>
